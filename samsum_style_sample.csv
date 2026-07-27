@@ -1,0 +1,160 @@
+id,dialogue,summary
+dlg_001,"Mia: Are we still meeting with the vendor at 3?
+Noah: Yes, but they moved it to Zoom.
+Mia: Can you send me the link?
+Noah: I will send it now and add it to the calendar.",Noah confirms the vendor meeting is still at 3 on Zoom and will send Mia the link and calendar invite.
+dlg_002,"Alex: The customer says the app keeps crashing after login.
+Priya: Did they update to the new version?
+Alex: Yes, they updated this morning.
+Priya: Ask for the device model and logs. I can review them before lunch.",A customer reports app crashes after updating. Priya asks Alex to collect the device model and logs for review before lunch.
+dlg_003,"Sam: I missed the first half of the group chat. What did we decide?
+Lina: We picked the blue design, moved the deadline to Friday, and Sarah will prepare the final file.
+Sam: Great, thanks. I will handle the client email.","The group selected the blue design, moved the deadline to Friday, assigned Sarah the final file, and Sam will email the client."
+dlg_004,"Nurse: Room 204 may be ready for discharge tomorrow.
+Coordinator: Does the patient need transportation?
+Nurse: Yes, and a follow-up appointment next week.
+Coordinator: I will arrange transport and call the clinic today.",Room 204 may be discharged tomorrow. The coordinator will arrange transportation and schedule a follow-up appointment.
+dlg_005,"Omar: The report is too long for the executive meeting.
+Grace: I can shorten it into key findings and recommendations.
+Omar: Please include the chart about retention.
+Grace: I will send a two-page version tonight.","Grace will shorten the report for executives, include the retention chart, and send a two-page version tonight."
+dlg_006,"Jake: Can someone cover the front desk from 1 to 2?
+Emily: I can cover it.
+Jake: Thank you. I have a training session during that hour.
+Emily: No problem, just forward calls to my extension.","Emily will cover the front desk from 1 to 2 while Jake attends training, and calls should be forwarded to her extension."
+dlg_007,"Ava: The shipment is delayed again.
+Ben: How late is it now?
+Ava: The carrier says it will arrive Monday instead of Friday.
+Ben: Let the warehouse know so they can adjust staffing.","The shipment is delayed until Monday, and Ben asks Ava to tell the warehouse so staffing can be adjusted."
+dlg_008,"Manager: The support queue doubled this week.
+Analyst: Most tickets are password resets and billing questions.
+Manager: Can we automate the simple ones first?
+Analyst: Yes, I will build a summary and routing plan.","The support queue increased, mostly due to password reset and billing tickets. The analyst will create an automation and routing plan."
+dlg_009,"Rana: Did you finish the slides for class?
+Mohammed: Almost. I still need the final recommendation slide.
+Rana: Add one chart and keep the wording simple.
+Mohammed: Good idea. I will update it before submitting.",Mohammed is finishing the class slides and will add a chart with simple wording before submission.
+dlg_010,"Chris: The model score improved after cleaning the labels.
+Dana: Did you check the errors too?
+Chris: Not yet.
+Dana: Please review the wrong predictions before choosing the final model.","The model score improved after label cleaning, but Dana asks Chris to review wrong predictions before final model selection."
+dlg_011,"Mom: Please pick up milk and bread on your way home.
+Ali: Sure. Anything else?
+Mom: Also eggs if they are not expensive.
+Ali: I will check and text you from the store.","Ali will pick up milk, bread, and possibly eggs on the way home and text from the store."
+dlg_012,"Teacher: Tomorrow we will practice responding to news on social media.
+Student: Should we prepare examples?
+Teacher: Yes, bring one positive and one negative news example.
+Student: Okay, I will prepare both.","The class will practice responding to social media news tomorrow, and students should bring positive and negative news examples."
+dlg_013,"Hassan: The Wi-Fi is slow in the office again.
+IT: Is it affecting everyone or only your laptop?
+Hassan: Everyone near the conference room.
+IT: I will restart the access point and check the router logs.","The office Wi-Fi is slow near the conference room, so IT will restart the access point and check router logs."
+dlg_014,"Nora: The patient survey results are lower this month.
+Luis: Which area dropped the most?
+Nora: Waiting time and communication.
+Luis: We should include both in the improvement plan.","Patient survey scores dropped mainly in waiting time and communication, which will be included in the improvement plan."
+dlg_015,"Fatima: I cannot find the latest invoice.
+Mark: It is in the shared drive under July expenses.
+Fatima: Can you rename it with the vendor name?
+Mark: Yes, I will rename it today.",Mark tells Fatima the invoice is in July expenses and will rename it with the vendor name today.
+dlg_016,"Sophia: Our meeting is too early for the West Coast team.
+Daniel: Should we move it to 11 Central?
+Sophia: That would work better.
+Daniel: I will update the recurring invite.",The team will move the recurring meeting to 11 Central to better accommodate the West Coast team.
+dlg_017,"John: The dashboard is missing yesterday's numbers.
+Mei: The data job failed at midnight.
+John: Can we rerun it?
+Mei: Yes, I will rerun it and add an alert for failures.",The dashboard is missing data because the midnight job failed. Mei will rerun it and add a failure alert.
+dlg_018,"Layla: The new policy confused some users.
+Ibrahim: What part caused the most questions?
+Layla: The refund deadline.
+Ibrahim: Let us add a short FAQ and example cases.","Users are confused about the refund deadline, so the team will add a short FAQ and examples."
+dlg_019,"Victor: We need a faster way to catch up after long chats.
+Sara: Maybe an automatic summary at the top would help.
+Victor: It should include decisions and action items.
+Sara: I will prototype that feature this week.",Sara will prototype an automatic chat summary feature that highlights decisions and action items.
+dlg_020,"Ethan: Did the client approve the budget?
+Olivia: They approved the first phase only.
+Ethan: When do they review phase two?
+Olivia: Next Tuesday after they see the pilot results.",The client approved only the first phase and will review phase two next Tuesday after seeing pilot results.
+dlg_021,"Supervisor: We had three late deliveries today.
+Driver: Two were because of traffic and one because the address was wrong.
+Supervisor: Document the reasons in the report.
+Driver: I will update it before my shift ends.",There were three late deliveries due to traffic and an incorrect address. The driver will document the reasons before the shift ends.
+dlg_022,"Maya: The onboarding chat has over 200 messages.
+Leo: New employees keep asking the same questions.
+Maya: A summary and FAQ would save time.
+Leo: I will turn the main answers into a pinned guide.","The onboarding chat is too long, so Leo will create a pinned guide from the main answers to reduce repeated questions."
+dlg_023,"Aisha: The clinic schedule changed for tomorrow.
+Reception: Which doctors are affected?
+Aisha: Dr. Kim starts at 10 and Dr. Patel is remote.
+Reception: I will update patients by text message.",Tomorrow's clinic schedule changed: Dr. Kim starts at 10 and Dr. Patel is remote. Reception will text patients.
+dlg_024,"Tariq: The presentation needs to be understandable for executives.
+Huda: I will remove most technical terms.
+Tariq: Keep the business impact and risks.
+Huda: Done. I will add a slide for next steps too.","Huda will simplify the executive presentation, keep business impact and risks, and add a next steps slide."
+dlg_025,"Amy: We received mixed feedback on the chatbot.
+Ryan: What did users like?
+Amy: Fast answers, but they disliked inaccurate summaries.
+Ryan: Then our next test should focus on accuracy and hallucination checks.","Users liked the chatbot speed but disliked inaccurate summaries, so the next test will focus on accuracy and hallucination checks."
+dlg_026,"Carlos: The training run stopped after 20 minutes.
+Nina: Was it a memory error?
+Carlos: Yes, the batch size was too high.
+Nina: Lower the batch size and use gradient accumulation.","The training run failed due to memory limits, so Carlos should lower batch size and use gradient accumulation."
+dlg_027,"Elena: The summary missed the final decision.
+Tom: Which decision?
+Elena: That we will launch the pilot on Monday.
+Tom: We need to add decision-focused evaluation examples.","The summary missed the decision to launch the pilot on Monday, so the team needs decision-focused evaluation examples."
+dlg_028,"Kevin: Can the model summarize customer calls too?
+Jade: It can, but calls have different structure than chat messages.
+Kevin: So we need more data?
+Jade: Yes, call transcripts would improve performance.","The model could summarize customer calls, but call transcripts would be needed because calls differ from chat messages."
+dlg_029,"Zain: The notebook is ready, but the README is still weak.
+Mona: Add setup steps, results, and limitations.
+Zain: Should I include screenshots?
+Mona: Yes, include the best chart and sample summary output.","Zain needs to improve the README with setup steps, results, limitations, screenshots, and sample summary output."
+dlg_030,"Rachel: The sales team wants weekly conversation summaries.
+Ivan: What should the summaries include?
+Rachel: Customer objections, follow-up tasks, and pricing questions.
+Ivan: That would help managers coach the team.","The sales team wants weekly summaries covering objections, follow-up tasks, and pricing questions to help managers coach representatives."
+dlg_031,"Kim: The model repeats the same phrase in long outputs.
+Dev: We can limit max tokens and adjust repetition penalty.
+Kim: Will that shorten the summaries?
+Dev: Yes, but it should make them cleaner.","The model repeats phrases in long outputs, so the team will limit max tokens and adjust repetition settings to make summaries cleaner."
+dlg_032,"Paul: We need to compare the automatic summary with the human summary.
+Nadia: ROUGE can measure word overlap.
+Paul: Is that enough?
+Nadia: No, we should also do human review for accuracy and usefulness.","The team will use ROUGE to compare automatic and human summaries, but will also use human review for accuracy and usefulness."
+dlg_033,"Amal: The app should not summarize private messages without permission.
+Chris: Good point. We need consent and privacy settings.
+Amal: Also, users should delete summaries if they want.
+Chris: I will add that to the risk section.",The app should require consent before summarizing private messages and allow users to delete summaries; Chris will add this to the risk section.
+dlg_034,"Rami: The summaries are useful, but sometimes too general.
+Helen: We can add categories like decisions, tasks, and dates.
+Rami: That would make them easier to scan.
+Helen: I will test that format next.","Helen will test a more structured summary format with decisions, tasks, and dates to make summaries easier to scan."
+dlg_035,"Liam: Did we finish the deployment plan?
+Emma: Mostly. We still need monitoring metrics.
+Liam: Track latency, failure rate, and user satisfaction.
+Emma: I will add those to the report.","Emma will finish the deployment plan by adding monitoring metrics for latency, failure rate, and user satisfaction."
+dlg_036,"Noor: The model worked well on short chats but struggled on long ones.
+Owen: Maybe we should chunk long conversations.
+Noor: Then summarize each chunk?
+Owen: Yes, and combine the chunk summaries at the end.","The model struggles with long chats, so the team will try chunking conversations and combining chunk summaries."
+dlg_037,"Iris: The legal team asked about data retention.
+Samir: We should not store raw conversations longer than needed.
+Iris: Can we store only generated summaries?
+Samir: Maybe, but we still need a deletion policy.","The legal team raised data retention concerns, and the team needs a policy for raw conversations, summaries, and deletion."
+dlg_038,"Peter: The human summaries mention names better than the model.
+Aya: That means entity preservation is a weakness.
+Peter: How do we test that?
+Aya: Count whether important people, dates, and tasks appear correctly.","The model struggles with preserving names and entities, so the team will test whether people, dates, and tasks appear correctly."
+dlg_039,"Sofia: The beta users want the summary in bullet points.
+Matt: Should we keep one paragraph too?
+Sofia: Maybe offer both options.
+Matt: I will add a setting for summary style.","Beta users prefer bullet-point summaries, so Matt will add a setting that offers both paragraph and bullet formats."
+dlg_040,"Yara: The final report should connect the results to business value.
+Adam: I will explain time saved and fewer missed decisions.
+Yara: Also mention that human review is still important.
+Adam: Yes, it is a support tool, not a replacement.","Adam will connect the final report to time savings, fewer missed decisions, and the need for human review because the model is only a support tool."
